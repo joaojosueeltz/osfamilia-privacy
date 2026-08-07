@@ -15,7 +15,7 @@
 <body>
 
   <h1>Política de Privacidade — SOS Família</h1>
-  <p><strong>Última atualização:</strong> 09 de maio de 2026</p>
+  <p><strong>Última atualização:</strong> 07 de agosto de 2026</p>
 
   <p>O aplicativo <strong>SOS Família</strong> é um sistema de alerta de emergência familiar desenvolvido por João Josué Eltz. Esta política descreve como tratamos as informações dos usuários.</p>
 
@@ -31,26 +31,33 @@
   <ul>
     <li>O token push é enviado ao servidor privado da família para permitir o recebimento de alertas de emergência quando o app está fechado</li>
     <li>O nome de usuário é usado apenas para identificação nos alertas (ex: "JOAO acionou emergência!")</li>
-    <li>Os dados não são compartilhados com terceiros</li>
     <li>Os dados não são usados para fins comerciais ou publicitários</li>
+    <li>Os dados não são vendidos nem compartilhados com terceiros para fins de marketing</li>
   </ul>
 
-  <h2>3. Armazenamento</h2>
+  <h2>3. Serviços de Terceiros</h2>
+  <p>Para o envio das notificações push funcionar, o app depende dos seguintes serviços de terceiros, que processam apenas o token de notificação (nenhum outro dado):</p>
+  <ul>
+    <li><strong>Expo (Expo Push Notification Service)</strong> — gera e entrega o token de notificação em ambas as plataformas. <a href="https://expo.dev/privacy" target="_blank" rel="noopener">Política de privacidade da Expo</a></li>
+    <li><strong>Firebase Cloud Messaging (Google)</strong> — usado no Android para a entrega efetiva das notificações push. <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Política de privacidade do Firebase</a></li>
+  </ul>
+
+  <h2>4. Armazenamento</h2>
   <p>Os dados são armazenados:</p>
   <ul>
     <li>Localmente no dispositivo (AsyncStorage) — preferências do app</li>
     <li>No servidor privado da família (Raspberry Pi) — apenas o token push, para envio de alertas</li>
   </ul>
 
-  <h2>4. Segurança</h2>
+  <h2>5. Segurança</h2>
   <p>A comunicação entre o app e o servidor utiliza HTTPS. O acesso ao sistema requer autenticação com usuário e senha configurados pelo administrador da família.</p>
 
-  <h2>5. Exclusão de Dados</h2>
+  <h2>6. Exclusão de Dados</h2>
   <p>Para solicitar a exclusão dos seus dados (token push e nome de usuário), envie um e-mail para:</p>
   <p><a href="mailto:sie.escolasegura@gmail.com">sie.escolasegura@gmail.com</a></p>
   <p>A solicitação será atendida em até 7 dias úteis.</p>
 
-  <h2>6. Contato</h2>
+  <h2>7. Contato</h2>
   <p>Dúvidas sobre esta política:<br>
   <a href="mailto:sie.escolasegura@gmail.com">sie.escolasegura@gmail.com</a></p>
 
